@@ -346,8 +346,8 @@ deco_dry_summary <- deco_dry %>%
     Ratio_mean = mean(Ratio),
     Ratio_median = median(Ratio),
     Ratio_sd = sd(Ratio),
-    Ratio_lwr = qi(Ratio, .width = 0.99)[1],
-    Ratio_upr = qi(Ratio, .width = 0.99)[2],
+    Ratio_lwr = qi(Ratio, .width = 0.9)[1],
+    Ratio_upr = qi(Ratio, .width = 0.9)[2],
     n = n()
   ) %>%
   ungroup() %T>%
